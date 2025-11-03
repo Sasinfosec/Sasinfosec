@@ -1,7 +1,7 @@
-- 👋 Hi, I’m @Sasi
-- 👀 I’m interested in Security, Cryptograpghy and Automation.
-- 🌱 I’m currently learning Cryptography and Post-Quantum Cryptography
-- ✨ Programming Skills - Java, Python.
+👋 Hi, I’m Sasi  
+🔎 Interested in Offensive Security, Cryptography & Automation  
+🌱 Currently building Red Team skills — focus on adversary emulation, reconnaissance, and automation  
+🛠️ Programming: Python, Bash, Java (familiar)  
 
 
 <!---
