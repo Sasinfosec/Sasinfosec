@@ -1,7 +1,5 @@
-👋 Hi, I’m Sasi  
-🔎 Interested in Offensive Security, Cryptography & Automation  
-🌱 Currently building Red Team skills — focus on adversary emulation, reconnaissance, and automation  
-🛠️ Programming: Python, Bash, Java (familiar)  
+👋 Hi, I’m Sasi   
+🛠️ Programming: Python, Bash, Java (familiar), Go(Started in May 2026) 
 
 
 <!---
