@@ -1,5 +1,5 @@
 👋 Hi, I’m Sasi   
-🛠️ Programming: Python, Bash, Java (familiar), Go(Started in May 2026) 
+ 
 
 
 <!---
